@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Login page</title>
+    <style>
+        body{
+                font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    .login-block {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 27px;
+    width: 400px;
+}
+        form
+        {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        input {
+            padding: 16px 18px;
+            border: 1px solid #d1d1d1;
+            border-radius: 8px;
+            background-color: white;
+        }
+        h2
+        {
+            color: white;
+            text-align: center;
+            margin-bottom: 20px;
+            text-decoration: none;
+        }
+        #submit-btn
+        {
+            background-color: #364fde;
+            border-radius: 9px;
+            color: white;
+            margin-top: 8px;
+            height: 40px;
+        }
+        #submit-btn:hover {
+    background-color: #1e2b79;
+    box-shadow: 1px 1px 10px grey;
+}
+        .card h1,
+.card h3,
+.card p {
+    text-align: center;
+}
+    .login-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 27px;
+    width: 400px;
+}
+    </style>
+</head>
+<body> 
+    <div class="login-block">
+        <div class="card">
+        <h1>Welcome Back!</h1>
+        <h3>Login to your account</h3>
+        <form >
+            <label for="email">Email Address</label>
+            <input type="email" placeholder="Enter your email">
+            <label for="password">Password</label>
+            <input type="password" placeholder="Enter your password">
+            <button type="submit" id="submit-btn">Login</button>
+            <p>Dont have a account? <a href="#">Register</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
