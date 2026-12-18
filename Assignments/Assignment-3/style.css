@@ -1,0 +1,305 @@
+/* Shared colors and spacing */
+:root {
+  --navy: #15375d;
+  --gold: #ffbd38;
+  --pale-blue: #f3f7fb;
+  --text: #34445a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+}
+
+.container {
+  width: min(100% - 40px, 1120px);
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding: 65px 0 75px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h2, h3 {
+  color: var(--navy);
+}
+
+a {
+  color: inherit;
+}
+
+/* Header and navigation */
+.site-header {
+  background: var(--navy);
+  color: white;
+}
+
+.header-content {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.brand strong, .brand small {
+  display: block;
+}
+
+.brand strong {
+  font-size: 19px;
+}
+
+.brand small {
+  margin-top: 3px;
+  font-size: 10px;
+}
+
+nav {
+  display: flex;
+  gap: 26px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover, .site-footer a:hover {
+  text-decoration: underline;
+}
+
+/* The background image provides the requested college banner. The gradient keeps text legible. */
+.hero {
+  min-height: 340px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background: linear-gradient(rgba(10, 31, 53, .72), rgba(10, 31, 53, .72)), url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=85") center / cover, var(--navy);
+}
+
+.hero-content {
+  padding-block: 55px;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 16px;
+}
+
+.hero p {
+  line-height: 1.6;
+  margin-bottom: 26px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 25px;
+  border-radius: 4px;
+  background: var(--gold);
+  color: #102b4c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #ffd06b;
+}
+
+/* Course cards */
+.courses {
+  background: var(--pale-blue);
+  text-align: center;
+}
+
+.courses h2, .admission h2 {
+  margin-bottom: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.section-intro {
+  margin-bottom: 32px;
+  text-align: center;
+  color: #657083;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.course-card {
+  padding: 30px 25px;
+  background: white;
+  border-radius: 9px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 5px 18px rgba(23, 50, 77, .1);
+}
+
+.course-icon {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 32px;
+}
+
+.course-card h3 {
+  margin-bottom: 13px;
+  font-size: 19px;
+}
+
+.course-card p {
+  margin-bottom: 0;
+  line-height: 1.55;
+  font-size: 14px;
+}
+
+/* Admission form */
+.admission {
+  background: #eaf1f8;
+}
+
+.enquiry-form {
+  width: min(100%, 530px);
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(23, 50, 77, .12);
+}
+
+.enquiry-form label {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.enquiry-form input, .enquiry-form select, .enquiry-form textarea {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 11px 12px;
+  border: 1px solid #d5dbe2;
+  border-radius: 4px;
+  background: white;
+  font: inherit;
+  font-size: 14px;
+}
+
+.enquiry-form textarea {
+  resize: vertical;
+}
+
+.enquiry-form button {
+  width: 100%;
+  padding: 13px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--navy);
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.enquiry-form button:hover {
+  background: #24517e;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Footer */
+.site-footer {
+  padding: 32px 0 20px;
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.site-footer h2 {
+  color: white;
+  font-size: 19px;
+}
+
+.site-footer address {
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.site-footer address p {
+  margin-bottom: 2px;
+}
+
+.copyright {
+  margin: 20px 0 0;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255,255,255,.2);
+  font-size: 12px;
+}
+
+/* Stack cards and navigation on narrow screens. */
+@media (max-width: 680px) {
+  .header-content {
+    flex-direction: column;
+    padding-block: 16px;
+  }
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px 22px;
+  }
+  .hero {
+    min-height: 320px;
+  }
+  .desktop-break {
+    display: none;
+  }
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-padding {
+    padding-block: 45px;
+  }
+  .enquiry-form {
+    padding: 22px;
+  }
+}
